@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Office/Business :: Scheduling",
 ]
 dependencies = [
-    "httpx>=0.28,<0.29",
+    "httpx>=0.28,<0.30",
     "caldav>=3.0,<4",
     "icalendar>=6.0,<8",
     "tzdata>=2025.2,<2028",
